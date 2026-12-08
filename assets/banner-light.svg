@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="168" viewBox="0 0 840 168" role="img" aria-labelledby="title description">
+  <title id="title">Tianyi Lyu</title>
+  <desc id="description">LLM Pretraining Data · Training Dynamics · Agent Tooling. Hong Kong · HKU MDASC.</desc>
+  <style>
+    text { font-family: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif; fill: #161615; }
+    .name { font-size: 36px; font-weight: 600; letter-spacing: -1.1px; }
+    .focus { font-size: 13px; letter-spacing: 0.1px; }
+    .location { font-size: 11px; letter-spacing: 0.4px; opacity: 0.68; }
+    .grid { fill: none; stroke: #161615; stroke-opacity: 0.12; stroke-width: 1; }
+    .pulse { fill: #2352C8; opacity: 0.55; animation: pulse 6s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 0.75; } }
+    @media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }
+  </style>
+  <rect width="840" height="168" fill="#FAF9F6"/>
+  <rect x="0.5" y="0.5" width="839" height="167" fill="none" stroke="#161615" stroke-opacity="0.14"/>
+  <path d="M32 29H56" fill="none" stroke="#2352C8" stroke-width="2"/>
+  <text class="name" x="32" y="73">Tianyi Lyu</text>
+  <text class="focus" x="32" y="103">LLM Pretraining Data · Training Dynamics · Agent Tooling</text>
+  <circle cx="35" cy="133" r="2" fill="#2352C8"/>
+  <text class="location" x="46" y="137">Hong Kong · HKU MDASC</text>
+  <g aria-hidden="true">
+    <path d="M658.5 32V136" fill="none" stroke="#161615" stroke-opacity="0.1"/>
+    <path class="grid" d="M696.5 44.5H804.5M696.5 62.5H804.5M696.5 80.5H804.5M696.5 98.5H804.5M696.5 116.5H804.5M696.5 44.5V116.5M714.5 44.5V116.5M732.5 44.5V116.5M750.5 44.5V116.5M768.5 44.5V116.5M786.5 44.5V116.5M804.5 44.5V116.5"/>
+    <rect x="714.5" y="62.5" width="18" height="18" fill="#161615" opacity="0.06"/>
+    <rect x="750.5" y="80.5" width="18" height="18" fill="#2352C8" opacity="0.12"/>
+    <rect x="786.5" y="44.5" width="18" height="18" fill="#2352C8" opacity="0.08"/>
+    <rect class="pulse" x="756" y="86" width="7" height="7"/>
+  </g>
+</svg>
