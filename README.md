@@ -5,7 +5,7 @@
   <img src="assets/banner-light.svg" alt="Tianyi Lyu — LLM Pretraining Data · Training Dynamics · Agent Tooling — Hong Kong · HKU MDASC" width="840">
 </picture>
 
-I’m a Data Science master's student at HKU who wandered from FinTech into LLM pretraining and systems. I like building pipelines that stay honest at scale—and small tools that take the friction out of how I work.
+I’m Tianyi (Alex) Lyu, a Data Science master's student at HKU who wandered from FinTech into LLM pretraining and systems. I like building pipelines that stay honest at scale—and small tools that take the friction out of how I work.
 
 ### Open Source
 
