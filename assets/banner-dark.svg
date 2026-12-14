@@ -1,24 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="168" viewBox="0 0 840 168" role="img" aria-labelledby="title description">
   <title id="title">Tianyi Lyu</title>
-  <desc id="description">A single blue cell pulses in a small grid.</desc>
+  <desc id="description">A tuxedo cat in blue glasses reaches for a blue dot beside the name Tianyi Lyu.</desc>
   <style>
-    text { font-family: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif; fill: #ECEEF2; }
-    .name { font-size: 53px; font-weight: 600; letter-spacing: -1.1px; }
-    .grid { fill: none; stroke: #ECEEF2; stroke-opacity: 0.12; stroke-width: 1; }
-    .pulse { fill: #74A3FF; opacity: 0.55; animation: pulse 6s ease-in-out infinite; }
-    @keyframes pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 0.75; } }
-    @media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }
+    text { font-family: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif; }
+    .name { font-family: Newsreader, Georgia, "Times New Roman", serif; font-size: 72px; font-weight: 500; letter-spacing: -2px; fill: #eceef2; }
+    .ink { fill: #eceef2; }
+    .face { fill: #0d0f12; }
+    .accent { fill: #74a3ff; stroke: #74a3ff; }
+    .whiskers, .mouth, .tail, .arm, .paw-toes { fill: none; stroke: #eceef2; stroke-linecap: round; stroke-linejoin: round; }
+    .glasses { fill: #0d0f12; stroke: #74a3ff; }
+    .paw { fill: #0d0f12; stroke: #eceef2; stroke-linejoin: round; }
   </style>
-  <rect width="840" height="168" fill="#0D0F12"/>
-  <rect x="0.5" y="0.5" width="839" height="167" fill="none" stroke="#ECEEF2" stroke-opacity="0.14"/>
-  <path d="M32 29H56" fill="none" stroke="#74A3FF" stroke-width="2"/>
-  <text class="name" x="32" y="110">Tianyi Lyu</text>
+  <rect width="840" height="168" fill="#0d0f12"/>
+  <path d="M32 29H55" fill="none" stroke="#74a3ff" stroke-width="2"/>
+  <text class="name" x="32" y="103">Tianyi Lyu</text>
   <g aria-hidden="true">
-    <path d="M658.5 32V136" fill="none" stroke="#ECEEF2" stroke-opacity="0.1"/>
-    <path class="grid" d="M696.5 44.5H804.5M696.5 62.5H804.5M696.5 80.5H804.5M696.5 98.5H804.5M696.5 116.5H804.5M696.5 44.5V116.5M714.5 44.5V116.5M732.5 44.5V116.5M750.5 44.5V116.5M768.5 44.5V116.5M786.5 44.5V116.5M804.5 44.5V116.5"/>
-    <rect x="714.5" y="62.5" width="18" height="18" fill="#ECEEF2" opacity="0.06"/>
-    <rect x="750.5" y="80.5" width="18" height="18" fill="#74A3FF" opacity="0.12"/>
-    <rect x="786.5" y="44.5" width="18" height="18" fill="#74A3FF" opacity="0.08"/>
-    <rect class="pulse" x="756" y="86" width="7" height="7"/>
+    <circle class="accent" cx="580" cy="82" r="7.5"/>
+    <path d="M565 66l-7-8M561 83l-10 1M569 56l-2-10" fill="none" stroke="#74a3ff" stroke-width="2.5" stroke-linecap="round"/>
+    <path class="tail" stroke-width="13" d="M758 62C791 39 823 40 824 59C826 76 810 80 800 73"/>
+    <path class="arm" stroke-width="12" d="M670 83Q641 85 610 82"/>
+    <g transform="translate(596 82) rotate(-8) scale(.48)">
+      <path class="paw" stroke-width="7" d="M-32 2C-32-33 30-34 35-4C43 38 4 32-2 32C-22 33-34 24-32 2Z"/>
+      <path class="paw-toes" stroke-width="5" d="M-12 13Q-10 26-6 30M6 12Q7 24 11 30"/>
+    </g>
+    <g transform="translate(720 82) scale(.48)">
+      <path class="ink" d="M-123-5Q-134-65-129-120Q-128-134-116-129Q-70-109-37-79Q6-87 41-78Q84-112 119-125Q130-129 130-118Q135-55 121-7C145 58 113 104 3 105C-97 106-147 65-123-5Z"/>
+      <path class="accent" d="M-111-56L-111-104Q-84-92-60-68Q-89-64-111-42ZM69-67Q91-89 112-97L109-42Q90-60 69-67Z"/>
+      <path class="face" d="M-104 12C-111-44-65-71-27-47L-4-29Q0-26 5-31L30-48C72-72 111-37 104 15C134 69 71 93 1 93C-73 94-126 65-104 12Z"/>
+      <path class="whiskers" stroke-width="6" d="M-96 40l-56-8M-96 55l-51 13M94 43l57-9M96 57l50 11"/>
+      <path d="M-126-4l20 6M-21 8Q0-3 21 8M106 0l19-5" fill="none" stroke="#74a3ff" stroke-width="14" stroke-linecap="round"/>
+      <g class="glasses" stroke-width="13">
+        <rect x="-109" y="-22" width="89" height="66" rx="17"/>
+        <rect x="20" y="-22" width="89" height="66" rx="17"/>
+      </g>
+      <g class="ink"><rect x="-91" y="0" width="21" height="34" rx="10.5"/><rect x="39" y="0" width="21" height="34" rx="10.5"/></g>
+      <path class="ink" d="M-10 44Q-14 40-8 40H8Q14 40 10 44L2 52Q0 54-2 52Z"/>
+      <path class="mouth" stroke-width="5" d="M0 51V55Q-6 66-17 60M0 55Q6 66 17 60"/>
+    </g>
   </g>
 </svg>

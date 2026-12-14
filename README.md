@@ -5,7 +5,7 @@ English · [简体中文](README_ZH.md)
   <img src="assets/banner-light.svg" alt="Tianyi Lyu" width="840">
 </picture>
 
-I’m Alex, a data science master’s student at the University of Hong Kong. I work on LLM pretraining data and training dynamics. I also build tools that let me check what an automated task actually did.
+I’m Alex, a data science master’s student at the University of Hong Kong. I work on LLM pretraining data and training dynamics. I build small tools that show what changed and what a website actually saved.
 
 [Website](https://tianyilyu.github.io/?lang=en) · [CV](https://tianyilyu.github.io/assets/Tianyi-Lyu-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/tianyi-lyu-32abb82a0) · [Email](mailto:Alextianyi2004@outlook.com)
 

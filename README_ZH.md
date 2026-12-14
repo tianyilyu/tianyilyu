@@ -5,7 +5,7 @@
   <img src="assets/banner-light.svg" alt="Tianyi Lyu（吕天一）" width="840">
 </picture>
 
-我是吕天一（Alex），在香港大学读数据科学硕士，主要关注大模型预训练数据和训练动力学。我也喜欢给自己写工具，方便核对自动化任务究竟改了什么。
+我是吕天一（Alex），在香港大学读数据科学硕士，主要关注大模型预训练数据和训练动力学。我也做些小工具，方便查看代码改了什么、网申系统实际保存了什么。
 
 [个人网站](https://tianyilyu.github.io/?lang=zh) · [中文简历](https://tianyilyu.github.io/assets/Tianyi-Lyu-CV-ZH.pdf) · [LinkedIn](https://www.linkedin.com/in/tianyi-lyu-32abb82a0) · [邮箱](mailto:Alextianyi2004@outlook.com)
 
