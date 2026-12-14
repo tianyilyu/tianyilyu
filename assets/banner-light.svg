@@ -7,7 +7,7 @@
     .ink { fill: #171716; }
     .face { fill: #faf9f6; }
     .accent { fill: #2352c8; stroke: #2352c8; }
-    .whiskers, .mouth, .tail, .arm, .paw-toes { fill: none; stroke: #171716; stroke-linecap: round; stroke-linejoin: round; }
+    .whiskers, .mouth, .arm, .paw-toes { fill: none; stroke: #171716; stroke-linecap: round; stroke-linejoin: round; }
     .glasses { fill: #faf9f6; stroke: #2352c8; }
     .paw { fill: #faf9f6; stroke: #171716; stroke-linejoin: round; }
   </style>
@@ -15,15 +15,14 @@
   <path d="M32 29H55" fill="none" stroke="#2352c8" stroke-width="2"/>
   <text class="name" x="32" y="103">Tianyi Lyu</text>
   <g aria-hidden="true">
-    <circle class="accent" cx="580" cy="82" r="7.5"/>
-    <path d="M565 66l-7-8M561 83l-10 1M569 56l-2-10" fill="none" stroke="#2352c8" stroke-width="2.5" stroke-linecap="round"/>
-    <path class="tail" stroke-width="13" d="M758 62C791 39 823 40 824 59C826 76 810 80 800 73"/>
-    <path class="arm" stroke-width="12" d="M670 83Q641 85 610 82"/>
-    <g transform="translate(596 82) rotate(-8) scale(.48)">
+    <circle class="accent" cx="637" cy="80" r="7.5"/>
+    <path d="M622 64l-7-8M618 81l-10 1M626 54l-2-10" fill="none" stroke="#2352c8" stroke-width="2.5" stroke-linecap="round"/>
+    <path class="arm" stroke-width="12" d="M700 83Q681 84 669 81"/>
+    <g transform="translate(666 82) rotate(-8) scale(.48)">
       <path class="paw" stroke-width="7" d="M-32 2C-32-33 30-34 35-4C43 38 4 32-2 32C-22 33-34 24-32 2Z"/>
       <path class="paw-toes" stroke-width="5" d="M-12 13Q-10 26-6 30M6 12Q7 24 11 30"/>
     </g>
-    <g transform="translate(720 82) scale(.48)">
+    <g transform="translate(748 82) scale(.40)">
       <path class="ink" d="M-123-5Q-134-65-129-120Q-128-134-116-129Q-70-109-37-79Q6-87 41-78Q84-112 119-125Q130-129 130-118Q135-55 121-7C145 58 113 104 3 105C-97 106-147 65-123-5Z"/>
       <path class="accent" d="M-111-56L-111-104Q-84-92-60-68Q-89-64-111-42ZM69-67Q91-89 112-97L109-42Q90-60 69-67Z"/>
       <path class="face" d="M-104 12C-111-44-65-71-27-47L-4-29Q0-26 5-31L30-48C72-72 111-37 104 15C134 69 71 93 1 93C-73 94-126 65-104 12Z"/>
